@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rsa-webapp
+  title: RSA Webapp
+  description: Primary RightStep Ahead Next.js web application
+  annotations:
+    github.com/project-slug: newrsa/rsa-webapp
+  tags:
+    - nextjs
+    - typescript
+    - tailwind
+spec:
+  type: website
+  lifecycle: production
+  owner: group:default/engineering
+  system: system:default/rsa-core
