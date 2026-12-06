@@ -6,6 +6,7 @@ metadata:
   description: Primary RightStep Ahead Next.js web application
   annotations:
     github.com/project-slug: newrsa/rsa-webapp
+    backstage.io/techdocs-ref: dir:.
   tags:
     - nextjs
     - typescript
